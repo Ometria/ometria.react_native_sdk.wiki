@@ -1,4 +1,5 @@
 [v1.2.1](https://github.com/Ometria/ometria.react_native_sdk/releases/tag/v1.2.1)
+
 _November 8th - 2021_
 * Removed bob package to fix typescript generation issues.
 * Added support for yarn berry.
